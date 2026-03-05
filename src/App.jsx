@@ -3,7 +3,9 @@ import Navbar from './componenets/Navbar'
 import './App.css'
 import Footer from './componenets/Footer'
 import Body from './componenets/Body'
-import Banner from './componenets/Banner'
+import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer } from 'react-toastify'
+
 
 
 const fetchData = async()=>{
@@ -27,6 +29,17 @@ function App() {
         <Body dataPromise ={dataPromise }></Body>
       </Suspense>
       <Footer></Footer>
+       <ToastContainer 
+        position="top-right" 
+        autoClose={3000} 
+        hideProgressBar={false} 
+        newestOnTop={false} 
+        closeOnClick 
+        rtl={false} 
+        pauseOnFocusLoss 
+        draggable 
+        pauseOnHover 
+      />
     </div>
       
     

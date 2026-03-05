@@ -1,4 +1,6 @@
 import React, { useState, use } from 'react';
+import { toast } from 'react-toastify';
+
 
 const Body = ({ dataPromise }) => {
     
@@ -15,9 +17,9 @@ const Body = ({ dataPromise }) => {
         if (!isExist && !isResolved) {
             setTasksStatus([...tasksStatus, ticket]);
            
-            alert(`Ticket Added: ${ticket.title}`);
+            toast.success("Done!")
         } else {
-            alert("This ticket is already in progress or resolved.");
+            toast.success("Done!")
         }
     };
 
@@ -31,7 +33,7 @@ const Body = ({ dataPromise }) => {
         setResolvedTasks([...resolvedTasks, ticket]);
         
       
-        alert(`Task Completed: ${ticket.title}`);
+        toast.success("Sucessfull")
     };
 
     return (
