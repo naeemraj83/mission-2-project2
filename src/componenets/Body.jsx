@@ -72,9 +72,11 @@ const Body = ({ dataPromise }) => {
                             >
                                 <div className="flex justify-between items-start mb-2">
                                     <h3 className="font-bold text-lg leading-tight w-3/4">{ticket.title}</h3>
-                                    <div className="badge badge-success badge-outline border-none bg-opacity-20 py-3 px-4 font-semibold text-xs">
-                                        ● {ticket.status || 'Open'}
-                                    </div>
+<div className={`badge badge-outline border-none rounded-2xl py-3 px-4 font-semibold text-xs bg-opacity-20 
+    ${ticket.status === 'Open' ? 'bg-green-500 text-green-700' : 
+      ticket.status === 'In-Progress' ? 'bg-yellow-200 text-yellow-700' : 'bg-yellow-200 text-yellow-700'}`}>
+    ● {ticket.status || 'Open'}
+</div>
                                 </div>
                                 <p className="text-sm text-slate-500 mb-6 line-clamp-2">{ticket.description}</p>
                                 <div className="flex justify-between items-center mt-auto">
@@ -130,7 +132,7 @@ const Body = ({ dataPromise }) => {
                                     resolvedTasks.map(res => (
                                         <div key={res.id} className="p-3 bg-green-50 border border-green-100 rounded text-sm shadow-sm">
                                             <p className="font-bold text-green-700">{res.title}</p>
-                                            <span className="text-xs text-slate-400">ID: {res.id}</span>
+                                            <span className="text-xs text-slate-400"> {res.id}</span>
                                         </div>
                                     ))
                                 )}
