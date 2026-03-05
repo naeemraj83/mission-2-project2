@@ -6,7 +6,7 @@ const Footer = () => {
             
 
 
-     <footer className="fixed bottom-0 left-0 w-full bg-black text-gray-300">
+     <footer className=" bottom-0 left-0 w-full bg-black text-gray-300">
       
       <div className="max-w-7xl mx-auto px-6 py-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8">
 
